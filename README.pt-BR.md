@@ -1,16 +1,18 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/capa-sparky-dark.png">
-  <img src="assets/capa-sparky.png" alt="AGY UsageHUD com Sparky — atividade, contexto e cota do modelo no Antigravity" width="1280">
+  <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="assets/readme/capa-celular-escuro.png">
+  <source media="(max-width: 599px)" srcset="assets/readme/capa-celular-claro.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/capa-escuro.png">
+  <img src="assets/readme/capa-claro.png" alt="AGY UsageHUD · Veja o contexto e a atividade da sessão. Uma pessoa confere o contexto e a atividade de três subagentes." width="1280">
 </picture>
 
 <h1 align="center">AGY UsageHUD</h1>
 
-<p align="center">Saiba quanto contexto e cota ainda restam no Antigravity. Plugin independente com painel lateral de uso de tokens, limite real da janela, subagentes e atividade da sessão, servido por um <strong>sidecar local</strong>.</p>
+<p align="center">Acompanhe o contexto, os limites de uso e a atividade dos subagentes na lateral do Antigravity.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-validado-0F3D3A?style=flat-square" alt="Windows validado">
-  <img src="https://img.shields.io/badge/Node.js-22%2B-161616?style=flat-square" alt="Node.js 22+">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-0F3D3A?style=flat-square" alt="Licença MIT"></a>
+  <img src="https://img.shields.io/badge/Antigravity-Windows-525A68?style=flat-square" alt="Antigravity no Windows">
+  <img src="https://img.shields.io/badge/Node.js-22%2B-2347B0?style=flat-square" alt="Node.js 22+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-525A68?style=flat-square" alt="Licença MIT"></a>
 </p>
 
 <p align="center">
@@ -24,13 +26,15 @@
 
 ## Sobre o projeto
 
-O Antigravity não mostra, durante o trabalho, quanto da janela de contexto você já gastou nem quanto ainda falta. Você descobre o limite quando bate nele. O UsageHUD põe essa informação na lateral da sessão e atualiza sozinho a cada 5 segundos.
+O UsageHUD abre um painel ao lado da sessão do Antigravity. A cada cinco segundos, ele atualiza o uso do contexto e a lista de subagentes em execução.
 
 O painel lê o `contextWindowUsage` do Language Server do próprio app e mostra o total usado, o limite efetivo da sessão, os grupos de tokens (mensagens, prompt de sistema e ferramentas), a cota do modelo e os subagentes em execução, cada um com o próprio contexto. **Sparky**, o mascote de estrelinha com olhos, acompanha atividades como leitura de arquivos, pesquisa, edição e uso do terminal.
 
 O plugin reúne manifesto, hooks, uma skill de handoff e um sidecar. O Antigravity gerencia o processo do sidecar; ele executa um servidor HTTP em loopback e fornece a página do painel. É uma integração local com o aplicativo, sem publicação no marketplace oficial.
 
-Interface em português do Brasil. A versão 1.4.0 foi validada localmente no Windows em 16/11/2026, com a cota lida do Language Server e o painel abrindo zerado ao reiniciar o app. A integração pode precisar de ajustes quando o Antigravity mudar seus formatos ou interfaces.
+A interface está em português do Brasil.
+
+A integração pode precisar de ajustes quando o Antigravity mudar seus formatos ou interfaces.
 
 ## Demonstração e recursos
 
@@ -124,7 +128,7 @@ Não há botão de pausa. Com a preferência de sistema **movimento reduzido**, 
 
 ## Começar a usar
 
-Você precisa do Antigravity App no Windows e de Node.js 22 ou superior no `PATH`. O teste local usou Node.js 22.21.1. O runtime usa módulos nativos do Node e o SDK fornecido pelo Antigravity, sem `npm install` ou chave de API de IA adicional.
+Você precisa do Antigravity App no Windows e de Node.js 22 ou superior no `PATH`. O runtime usa módulos nativos do Node e o SDK fornecido pelo Antigravity, sem `npm install` ou chave de API de IA adicional.
 
 Clone o projeto ou baixe o pacote da [release](https://github.com/ba-lison/agy-usage-hud/releases/latest):
 
@@ -183,10 +187,12 @@ Distribuído sob a [licença MIT](LICENSE).
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/assinatura-alison-balison-dark.svg">
-    <img src="assets/assinatura-alison-balison.svg" alt="Alison · BALISON" width="280">
-  </picture>
+  <a href="https://github.com/ba-lison">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/assinatura-escuro.svg">
+      <img src="assets/readme/assinatura-claro.svg" alt="Alison · BALISON" width="110">
+    </picture>
+  </a>
   <br>
   <sub>Tecnologia com traço humano.</sub>
 </p>

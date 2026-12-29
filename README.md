@@ -1,16 +1,18 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/capa-sparky-en-dark.png">
-  <img src="assets/capa-sparky-en.png" alt="AGY UsageHUD with Sparky — session activity, context and model quota in Antigravity" width="1280">
+  <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="assets/readme/capa-en-celular-escuro.png">
+  <source media="(max-width: 599px)" srcset="assets/readme/capa-en-celular-claro.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/capa-en-escuro.png">
+  <img src="assets/readme/capa-en-claro.png" alt="AGY UsageHUD · Track context and session activity. A person checks a context ring and the activity of three subagents." width="1280">
 </picture>
 
 <h1 align="center">AGY UsageHUD</h1>
 
-<p align="center">Know how much context and quota you have left in Antigravity. An independent plugin with a side panel for token usage, the real context window, subagents and session activity, served by a <strong>local sidecar</strong>.</p>
+<p align="center">Track context, usage limits and subagent activity in a side panel next to your Antigravity session.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-validated-0F3D3A?style=flat-square" alt="Validated on Windows">
-  <img src="https://img.shields.io/badge/Node.js-22%2B-161616?style=flat-square" alt="Node.js 22+">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F3D3A?style=flat-square" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Antigravity-Windows-525A68?style=flat-square" alt="Antigravity on Windows">
+  <img src="https://img.shields.io/badge/Node.js-22%2B-2347B0?style=flat-square" alt="Node.js 22+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-525A68?style=flat-square" alt="MIT license"></a>
 </p>
 
 <p align="center">
@@ -24,13 +26,15 @@
 
 ## About the project
 
-Antigravity does not show, while you work, how much of the context window you have already used or how much is left. You find out the limit when you hit it. UsageHUD puts that information beside the session and refreshes it every 5 seconds.
+UsageHUD adds a side panel to the active Antigravity session. It refreshes every five seconds so you can follow context usage and see which subagents are running.
 
 The panel reads `contextWindowUsage` from the app's own Language Server and shows the total used, the session's effective limit, the token groups (messages, system prompt and tools), the model quota and the running subagents, each with its own context. **Sparky**, a star mascot with eyes, follows activities such as reading files, searching, editing and using the terminal.
 
 The plugin bundles a manifest, hooks, a handoff skill and a sidecar. Antigravity manages the sidecar process; it runs an HTTP server on loopback and serves the panel page. It is a local integration with the app, with no publication in the official marketplace.
 
-The interface is in Brazilian Portuguese; this README is the English version. Version 1.4.0 was validated locally on Windows on 2026-11-16, with the quota read from the Language Server and the panel opening empty after an app restart. The integration may need adjustments when Antigravity changes its formats or interfaces.
+The interface is in Brazilian Portuguese.
+
+The integration may need adjustments when Antigravity changes its formats or interfaces.
 
 ## Demo and features
 
@@ -124,7 +128,7 @@ There is no pause button. With the system's **reduce motion** preference, all Sp
 
 ## Getting started
 
-You need the Antigravity App on Windows and Node.js 22 or later on the `PATH`. The local test used Node.js 22.21.1. The runtime uses native Node modules and the SDK provided by Antigravity, with no `npm install` or extra AI API key.
+You need the Antigravity App on Windows and Node.js 22 or later on the `PATH`. The runtime uses native Node modules and the SDK provided by Antigravity, with no `npm install` or extra AI API key.
 
 Clone the project or download the package from the [latest release](https://github.com/ba-lison/agy-usage-hud/releases/latest):
 
@@ -184,10 +188,12 @@ Distributed under the [MIT license](LICENSE).
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/assinatura-alison-balison-dark.svg">
-    <img src="assets/assinatura-alison-balison.svg" alt="Alison · BALISON" width="280">
-  </picture>
+  <a href="https://github.com/ba-lison">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/assinatura-escuro.svg">
+      <img src="assets/readme/assinatura-claro.svg" alt="Alison · BALISON" width="110">
+    </picture>
+  </a>
   <br>
   <sub>Technology with a human touch.</sub>
 </p>

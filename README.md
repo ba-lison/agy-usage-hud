@@ -2,7 +2,7 @@
   <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="assets/readme/capa-en-celular-escuro.png">
   <source media="(max-width: 599px)" srcset="assets/readme/capa-en-celular-claro.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/capa-en-escuro.png">
-  <img src="assets/readme/capa-en-claro.png" alt="AGY UsageHUD · Track context and session activity. A person checks a context ring and the activity of three subagents." width="1280">
+  <img src="assets/readme/capa-en-claro.png" alt="AGY UsageHUD · Track context and activity in Antigravity. Sparky and two subagents float next to the context gauge." width="1280">
 </picture>
 
 <h1 align="center">AGY UsageHUD</h1>

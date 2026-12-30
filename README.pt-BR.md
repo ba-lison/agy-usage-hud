@@ -2,7 +2,7 @@
   <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="assets/readme/capa-celular-escuro.png">
   <source media="(max-width: 599px)" srcset="assets/readme/capa-celular-claro.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/capa-escuro.png">
-  <img src="assets/readme/capa-claro.png" alt="AGY UsageHUD · Veja o contexto e a atividade da sessão. Uma pessoa confere o contexto e a atividade de três subagentes." width="1280">
+  <img src="assets/readme/capa-claro.png" alt="AGY UsageHUD · Contexto e atividade no Antigravity. Sparky e dois subagentes flutuam ao lado do indicador de contexto." width="1280">
 </picture>
 
 <h1 align="center">AGY UsageHUD</h1>
